@@ -66,7 +66,7 @@ Power BI Dashboard
 
 ## 📸 Dashboard Preview
 
-(https://github.com/prathamx11/Customer-Intelligence-Revenue-Analytics-/blob/main/Screenshot%202026-06-29%20001740.png
+(Dashboard.png
 
 )
 
